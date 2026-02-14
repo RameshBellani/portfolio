@@ -54,7 +54,7 @@ export function HeroSection() {
         >
           <div className="relative w-64 h-64 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-primary">
             <Image
-              src="https://res.cloudinary.com/dwffepf9q/image/upload/v1733905592/sasunkm90oiddlenotoo.jpg"
+              src="https://res.cloudinary.com/dwffepf9q/image/upload/v1771080481/136491880_ggnp1q.jpg"
               alt="Profile picture"
               fill
               className="object-cover"
